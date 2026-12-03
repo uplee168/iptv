@@ -115,6 +115,7 @@ ELEVEN體育1,rtmp://f13h.mine.nu/sat/tv731
 ELEVEN體育2,rtmp://f13h.mine.nu/sat/tv741
 緯來體育,rtmp://f13h.mine.nu/sat/tv721
 SBS CJB,http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+Astro AEC,https://cdn3.indevs.in/stream/live/aec/
 
 ANIMAL,#genre#
 ANIMAL PLANET,http://41.205.93.154/ANIMALPLANET/index.m3u8
