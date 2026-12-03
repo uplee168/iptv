@@ -195,6 +195,7 @@ AMC電影台,http://61.221.215.25:8800/hls/43/index.m3u8
 电影频道,#genre#
 周星驰电影,https://live.metshop.top/huya/11342412
 宇宙科幻合集,https://live.metshop.top/huya/11342428
+科幻电影,https://live.ottiptv.cc/yy/1354930209?zbj
 强森电影,https://live.metshop.top/huya/21059581
 怪兽电影,https://live.metshop.top/huya/21059577
 王晶电影,https://live.metshop.top/huya/11602058
